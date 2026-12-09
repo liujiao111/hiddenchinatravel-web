@@ -78,6 +78,7 @@ export const SKIP_INLINE_CTA_SLUGS = new Set([
   // Dali cluster pages already carry a route-decision CTA in context; do not
   // stack the generic prompt on top of it.
   "dali-travel-guide",
+  "dali-itinerary",
   "where-to-stay-in-dali",
 ]);
 
@@ -88,6 +89,7 @@ export const SKIP_INLINE_CTA_SLUGS = new Set([
  */
 export const DALI_YUNNAN_END_CTA_SLUGS = new Set([
   "dali-travel-guide",
+  "dali-itinerary",
   "where-to-stay-in-dali",
 ]);
 
